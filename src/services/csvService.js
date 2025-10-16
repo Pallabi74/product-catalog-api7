@@ -113,7 +113,8 @@ function validateProduct(row, rowNumber) {
 }
 
 module.exports = {
-  parseAndValidateCSV
+  parseAndValidateCSV,
+  validateProduct
 };
 
 

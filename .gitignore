@@ -1,39 +1,8 @@
-# Dependencies
 node_modules/
-
-# Database
+coverage/
 *.db
-*.sqlite
-*.sqlite3
-
-# Uploaded files
-uploads/
-
-# Environment variables
+uploads/*
+!uploads/.gitkeep
 .env
-.env.local
-.env.*.local
-
-# Logs
-logs/
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# OS files
 .DS_Store
-Thumbs.db
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# Build output
-dist/
-build/
-
-
+__tests__/test-files/
