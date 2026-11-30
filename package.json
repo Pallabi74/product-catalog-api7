@@ -1,5 +1,5 @@
 {
-  "name": "product-catalog-backend",
+  "name": "product-catalog-api7",
   "version": "1.0.0",
   "description": "Backend service for product catalog management",
   "main": "src/server.js",
@@ -10,7 +10,11 @@
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage"
   },
-  "keywords": ["products", "csv", "rest-api"],
+  "keywords": [
+    "products",
+    "csv",
+    "rest-api"
+  ],
   "author": "",
   "license": "ISC",
   "dependencies": {
@@ -25,5 +29,3 @@
     "@types/jest": "^29.5.5"
   }
 }
-
-
