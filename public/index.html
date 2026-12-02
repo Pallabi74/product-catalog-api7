@@ -1,0 +1,125 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2775.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;html&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Product Catalog Studio&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root { --bg:#f8fafc; --surface:#fff; --text:#0f172a; --muted:#64748b; --border:#e2e8f0; --accent:#2563eb; --accent-hover:#1d4ed8; --ok-bg:#dcfce7; --ok-tx:#166534; --err-bg:#fee2e2; --err-tx:#991b1b; --r:14px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>* { box-sizing:border-box; margin:0; padding:0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>header { background:var(--surface); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:10; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav { max-width:1160px; margin:0 auto; padding:16px 24px; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:1.15rem; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.dot { width:12px; height:12px; border-radius:999px; background:var(--accent); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill { font-size:.85rem; color:var(--muted); background:var(--bg); border:1px solid var(--border); padding:6px 12px; border-radius:999px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.wrap { max-width:1160px; margin:24px auto; padding:0 24px 64px; display:grid; gap:20px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.panel { background:var(--surface); border:1px solid var(--border); border-radius:var(--r); padding:20px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.title { font-size:.95rem; font-weight:600; margin-bottom:12px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid-f { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; align-items:end; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>label { display:block; font-size:.78rem; font-weight:600; color:var(--muted); margin-bottom:6px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>input { width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:10px; font-size:.9rem; background:var(--bg); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn { padding:10px 16px; border-radius:10px; border:1px solid transparent; font-weight:600; cursor:pointer; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.p { background:var(--accent); color:#fff; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.p:hover { background:var(--accent-hover); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.s { background:var(--bg); color:var(--text); border-color:var(--border); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.fb { margin-top:12px; padding:10px 14px; border-radius:10px; font-size:.88rem; display:none; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.fb.show { display:block; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.fb.ok { background:var(--ok-bg); color:var(--ok-tx); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.fb.err { background:var(--err-bg); color:var(--err-tx); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:16px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card { background:var(--surface); border:1px solid var(--border); border-radius:var(--r); padding:18px; display:flex; flex-direction:column; justify-content:space-between; gap:12px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sku { font-size:.75rem; font-weight:700; color:var(--accent); text-transform:uppercase; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.name { font-size:1.05rem; font-weight:700; margin-top:4px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.meta { font-size:.85rem; color:var(--muted); margin-top:4px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.price-row { display:flex; gap:8px; align-items:baseline; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.price { font-size:1.15rem; font-weight:700; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.mrp { font-size:.85rem; color:var(--muted); text-decoration:line-through; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stock { font-size:.8rem; color:var(--muted); font-weight:600; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pager { display:flex; justify-content:center; align-items:center; gap:12px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.empty { grid-column:1/-1; text-align:center; padding:40px; color:var(--muted); background:var(--surface); border:1px dashed var(--border); border-radius:var(--r); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;header&gt;&lt;div class="nav"&gt;&lt;div class="brand"&gt;&lt;span class="dot"&gt;&lt;/span&gt;&lt;span&gt;Product Catalog&lt;/span&gt;&lt;/div&gt;&lt;div class="pill" id="badge"&gt;Loading...&lt;/div&gt;&lt;/div&gt;&lt;/header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;main class="wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="panel"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="title"&gt;Upload CSV&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;form id="upForm" class="row"&gt;&lt;input type="file" id="csv" accept=".csv,text/csv" required /&gt;&lt;button class="btn p" type="submit"&gt;Upload&lt;/button&gt;&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div id="fb" class="fb"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="panel"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="title"&gt;Search &amp; Filter&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;form id="fForm" class="grid-f"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;&lt;label&gt;Brand&lt;/label&gt;&lt;input name="brand" placeholder="e.g. Nike" /&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;&lt;label&gt;Color&lt;/label&gt;&lt;input name="color" placeholder="e.g. Black" /&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;&lt;label&gt;Min Price&lt;/label&gt;&lt;input type="number" name="minPrice" min="0" step="0.01" placeholder="0" /&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;&lt;label&gt;Max Price&lt;/label&gt;&lt;input type="number" name="maxPrice" min="0" step="0.01" placeholder="5000" /&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="row"&gt;&lt;button class="btn p" type="submit"&gt;Filter&lt;/button&gt;&lt;button class="btn s" type="button" id="rst"&gt;Reset&lt;/button&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="grid" class="cards"&gt;&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="pager"&gt;&lt;button class="btn s" id="prev" disabled&gt;Previous&lt;/button&gt;&lt;span class="pill" id="pg"&gt;Page 1&lt;/span&gt;&lt;button class="btn s" id="next" disabled&gt;Next&lt;/button&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const st = { page:1, limit:12, totalPages:1, filtered:false, qs:"" };</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const grid = document.getElementById("grid"), badge = document.getElementById("badge"), pg = document.getElementById("pg"), prev = document.getElementById("prev"), next = document.getElementById("next"), fForm = document.getElementById("fForm"), rst = document.getElementById("rst"), upForm = document.getElementById("upForm"), fb = document.getElementById("fb");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const money = v =&gt; Number.isFinite(Number(v)) ? "₹" + Number(v).toLocaleString("en-IN") : "-";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function render(items) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!Array.isArray(items) || !items.length) { grid.innerHTML = '&lt;div class="empty"&gt;No products found. Upload a CSV or reset filters.&lt;/div&gt;'; return; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid.innerHTML = items.map(p =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const mrp = p.mrp &amp;&amp; Number(p.mrp) &gt; Number(p.price) ? '&lt;span class="mrp"&gt;' + money(p.mrp) + '&lt;/span&gt;' : "";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const meta = [p.brand, p.color, p.size ? "Size: " + p.size : null].filter(Boolean).join(" • ");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const qty = p.quantity ?? p.stock ?? 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return '&lt;article class="card"&gt;&lt;div&gt;&lt;div class="sku"&gt;' + (p.sku || "ITEM") + '&lt;/div&gt;&lt;div class="name"&gt;' + (p.name || "Product") + '&lt;/div&gt;&lt;div class="meta"&gt;' + (meta || "Item") + '&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;div class="price-row"&gt;&lt;span class="price"&gt;' + money(p.price) + '&lt;/span&gt;' + mrp + '&lt;/div&gt;&lt;div class="stock"&gt;Stock: ' + qty + '&lt;/div&gt;&lt;/div&gt;&lt;/article&gt;';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}).join("");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>async function load() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid.innerHTML = '&lt;div class="empty"&gt;Loading...&lt;/div&gt;';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const q = new URLSearchParams(st.qs); q.set("page", st.page); q.set("limit", st.limit);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const r = await fetch((st.filtered ? "/products/search?" : "/products?") + q.toString());</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const d = await r.json();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const items = Array.isArray(d) ? d : (d.products || d.data || []);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const total = d.total ?? items.length;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>st.totalPages = d.totalPages || Math.max(1, Math.ceil(total / st.limit));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>badge.textContent = total + " Products";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>pg.textContent = "Page " + st.page + " of " + st.totalPages;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>prev.disabled = st.page &lt;= 1; next.disabled = st.page &gt;= st.totalPages;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>render(items);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} catch { grid.innerHTML = '&lt;div class="empty"&gt;Could not load products.&lt;/div&gt;'; badge.textContent = "Error"; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>fForm.onsubmit = e =&gt; { e.preventDefault(); const q = new URLSearchParams(); for (const [k,v] of new FormData(fForm)) if (v.trim()) q.set(k, v.trim()); st.qs = q.toString(); st.filtered = !!st.qs; st.page = 1; load(); };</p>
+<p class="p1"><span class="Apple-converted-space">    </span>rst.onclick = () =&gt; { fForm.reset(); st.qs = ""; st.filtered = false; st.page = 1; load(); };</p>
+<p class="p1"><span class="Apple-converted-space">    </span>prev.onclick = () =&gt; { if (st.page &gt; 1) { st.page--; load(); } };</p>
+<p class="p1"><span class="Apple-converted-space">    </span>next.onclick = () =&gt; { if (st.page &lt; st.totalPages) { st.page++; load(); } };</p>
+<p class="p1"><span class="Apple-converted-space">    </span>upForm.onsubmit = async e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>e.preventDefault(); const f = document.getElementById("csv").files[0]; if (!f) return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const fd = new FormData(); fd.append("file", f);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>fb.className = "fb show ok"; fb.textContent = "Uploading...";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const r = await fetch("/upload", { method:"POST", body:fd }); const res = await r.json();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (!r.ok) { fb.className = "fb show err"; fb.textContent = res.error || res.message || "Failed"; return; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>fb.className = "fb show ok"; fb.textContent = "Uploaded! Processed: " + (res.inserted ?? res.processed ?? "OK");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>upForm.reset(); st.page = 1; load();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} catch { fb.className = "fb show err"; fb.textContent = "Upload error"; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p1"><span class="Apple-converted-space">    </span>load();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
