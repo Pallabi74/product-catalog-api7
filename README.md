@@ -1,4 +1,6 @@
-# Product Catalog Backend
+# Product Catalog API & Storefront
+
+Live Demo: https://product-catalog-api7.onrender.com/
 
 A Node.js backend service for managing product catalogs via CSV uploads. This service allows sellers to upload, validate, store, and search product data through REST APIs.
 
